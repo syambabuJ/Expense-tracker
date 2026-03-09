@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string-array name="categories">
+    <item>Food</item>
+    <item>Shopping</item>
+    <item>Transport</item>
+    <item>Bills</item>
+    <item>Entertainment</item>
+    <item>Health</item>
+    <item>Education</item>
+    <item>Other</item>
+</string-array>
+
+<string-array name="currencies">
+    <item>USD - US Dollar</item>
+    <item>EUR - Euro</item>
+    <item>GBP - British Pound</item>
+    <item>JPY - Japanese Yen</item>
+    <item>INR - Indian Rupee</item>
+    <item>CAD - Canadian Dollar</item>
+    <item>AUD - Australian Dollar</item>
+    <item>CNY - Chinese Yuan</item>
+</string-array>
+
+<string-array name="currency_codes">
+    <item>USD</item>
+    <item>EUR</item>
+    <item>GBP</item>
+    <item>JPY</item>
+    <item>INR</item>
+    <item>CAD</item>
+    <item>AUD</item>
+    <item>CNY</item>
+</string-array>
+
+<string-array name="budget_thresholds">
+    <item>50%</item>
+    <item>60%</item>
+    <item>70%</item>
+    <item>80%</item>
+    <item>90%</item>
+</string-array>
+
+<integer-array name="budget_threshold_values">
+    <item>50</item>
+    <item>60</item>
+    <item>70</item>
+    <item>80</item>
+    <item>90</item>
+</integer-array>
+</resources>

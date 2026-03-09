@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">Smart Expense Tracker</string>
+
+    <!-- Auth Strings -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="have_account">Already have an account? Login</string>
+    <string name="logout">Logout</string>
+
+    <!-- Expense Strings -->
+    <string name="add_expense">Add Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="date">Date</string>
+    <string name="note">Note (optional)</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Dashboard -->
+    <string name="total_expenses">Total Expenses</string>
+    <string name="budget_status">Budget Status</string>
+    <string name="recent_expenses">Recent Expenses</string>
+    <string name="view_all">View All</string>
+    <string name="this_month">This Month</string>
+
+    <!-- Budget -->
+    <string name="budget">Budget</string>
+    <string name="set_budget">Set Budget</string>
+    <string name="monthly_limit">Monthly Limit</string>
+    <string name="remaining">Remaining</string>
+    <string name="overspent">Overspent</string>
+    <string name="budget_progress">Budget Progress</string>
+
+    <!-- Analytics -->
+    <string name="analytics">Analytics</string>
+    <string name="expense_distribution">Expense Distribution</string>
+    <string name="spending_trends">Spending Trends</string>
+    <string name="top_categories">Top Categories</string>
+
+    <!-- AI Advisor -->
+    <string name="ai_advisor">AI Financial Advisor</string>
+    <string name="ai_insights">AI Insights</string>
+    <string name="financial_tips">Financial Tips</string>
+    <string name="analyze_spending">Analyze My Spending</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="currency">Currency</string>
+    <string name="notifications">Notifications</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="language">Language</string>
+    <string name="about">About</string>
+
+    <!-- Messages -->
+    <string name="loading">Loading...</string>
+    <string name="no_expenses">No expenses yet. Add your first expense!</string>
+    <string name="no_budgets">No budgets set. Create your first budget!</string>
+    <string name="error">Something went wrong</string>
+    <string name="success">Success!</string>
+    <string name="welcome_back">Welcome back!</string>
+    <string name="good_morning">Good Morning</string>
+    <string name="good_afternoon">Good Afternoon</string>
+    <string name="good_evening">Good Evening</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_ai">AI Advisor</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Validation -->
+    <string name="enter_email">Please enter email</string>
+    <string name="enter_valid_email">Please enter valid email</string>
+    <string name="enter_password">Please enter password</string>
+    <string name="password_mismatch">Passwords do not match</string>
+    <string name="enter_amount">Please enter amount</string>
+    <string name="select_category">Please select category</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

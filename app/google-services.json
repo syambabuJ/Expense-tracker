@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "398182974861",
+    "firebase_url": "https://sojh-6eeb3-default-rtdb.firebaseio.com",
+    "project_id": "sojh-6eeb3",
+    "storage_bucket": "sojh-6eeb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398182974861:android:6c8e4cbd0bf5ac2768e9c4",
+        "android_client_info": {
+          "package_name": "com.example.expensetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYgtgC9goNjLEimDmAHBuMi6BUhIu4HGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398182974861:android:9788c054deffbc0068e9c4",
+        "android_client_info": {
+          "package_name": "com.example.peerlink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYgtgC9goNjLEimDmAHBuMi6BUhIu4HGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
